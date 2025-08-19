@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="assets/images/icons/adnel-icon.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link
+      rel="stylesheet"
+      href="assets/imports/fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.css"
+    />
+    <link rel="stylesheet" href="shared/helpers.css" />
+    <link rel="stylesheet" href="assets/css/mobile.css" />
+    <link rel="stylesheet" href="assets/css/table.css" />
+    <link rel="stylesheet" href="assets/css/nav-user-dropdowns.css" />
+
+    <title>Adnel</title>
+  </head>
+  <body>
+    <!-- Navbar Section -->
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="web-brand">
+          <img src="assets/images/icons/adnel-icon.png" alt="adnel-logo" />
+          <h1>Adnel</h1>
+        </div>
+        <ul class="nav-items" id="navItems">
+          <li class="nav-links"><a href="index.html">Home</a></li>
+          <li class="nav-links"><a href="dashboard.html">Dashboard</a></li>
+          <li class="nav-links"><a href="docs.html">Docs</a></li>
+        </ul>
+        <div class="user" title="Administrator">
+          <div class="con-icons">
+            <!--Notifications Button Panel -->
+            <div class="msg-btn" id="msgBtn" title="Messages">
+              <i class="fa-solid fa-envelope"></i>
+              <span class="notif-count">3</span>
+            </div>
+            <!-- Dropdown Panel Messages-->
+            <div class="msg-dropdown" id="msgDropdown">
+              <h4>Messages</h4>
+              <ul class="msg-list">
+                <li>
+                  <strong>Registrar</strong><br />
+                  <small>“Enrollment update posted.”</small><br />
+                  <span class="timestamp">5 mins ago</span>
+                </li>
+                <li>
+                  <strong>Principal</strong><br />
+                  <small>“Please finalize class schedules.”</small><br />
+                  <span class="timestamp">1 hour ago</span>
+                </li>
+                <li>
+                  <strong>System</strong><br />
+                  <small>“Backup completed successfully.”</small><br />
+                  <span class="timestamp">Yesterday</span>
+                </li>
+              </ul>
+              <div class="dropdown-footer">
+                <a href="#">View all messages</a>
+              </div>
+            </div>
+
+            <!--Notifications Button Panel -->
+            <div class="notif-btn" id="notifBtn" title="Notifications">
+              <i class="fa-solid fa-bell"></i>
+              <span class="notif-count">5</span>
+            </div>
+            <!-- Notifications Dropdown Panel -->
+            <div class="notif-dropdown" id="notifDropdown">
+              <ul class="notif-list">
+                <li>
+                  <strong>System</strong>
+                  <small>New update Available</small>
+                  <span class="timestamp">10 mins ago</span>
+                </li>
+                <li>
+                  <strong>Admin</strong>
+                  <small>Backup completed successfully.</small>
+                  <span class="timestamp">30 mins ago</span>
+                </li>
+                <li>
+                  <strong>Server</strong>
+                  <small>Scheduled maintenance tonight.</small>
+                  <span class="timestamp">1 hour ago</span>
+                </li>
+              </ul>
+              <div class="dropdown-footer">
+                <a href="#">View all Notifications</a>
+              </div>
+            </div>
+          </div>
+          <div class="user-profile" id="profileBtn" aria-expanded="false">
+            <img src="assets/images/icons/user.png" alt="user profile" />
+          </div>
+          <div class="user-menu" id="userMenu">
+            <ul>
+              <li><a href="./auth/login.html">Login</a></li>
+              <li><a href="./auth/register.html">Register</a></li>
+              <li><a href="settings.html">Settings</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Mobile Sidebar: Nav links and control panel links -->
+    <aside role="complementary" class="sidebar" id="mobileMenu">
+      <ul class="side-items">
+        <li class="side-links"><a href="./index.html">Home</a></li>
+        <li class="side-links"><a href="./docs.html">Docs</a></li>
+        <li class="side-links"><a href="./dashboard.html">Dashboard</a></li>
+        <li class="side-links"><a href="./auth/login.html">Login</a></li>
+        <li class="side-links"><a href="./auth/register.html">Register</a></li>
+        <li class="side-links"><a href="settings.html">Settings</a></li>
+      </ul>
+    </aside>
+
+    <!-- Backdrop overlay for mobile menu -->
+    <div class="side-backdrop" id="sideBackdrop"></div>
+
+    <!-- Page Grid Layout -->
+    <div class="layout-grid">
+      <!-- Left Column: Control Panel -->
+      <aside role="complementary" class="control-panel" id="controlPanel">
+        <!-- Collapse Button -->
+        <div class="ctrl-p-menu" id="collapsedBtn" title="Open sidebar">
+          <i class="fa-solid fa-copy"></i>
+        </div>
+
+        <!-- Control Panel Content -->
+        <div class="panel-content">
+          <h3>User Management</h3>
+          <ul class="user-panel">
+            <li><a href="#">Users</a></li>
+            <li><a href="#">Roles</a></li>
+            <li><a href="#">Permissions</a></li>
+          </ul>
+
+          <h3>Content Management</h3>
+          <ul class="management-panel">
+            <li><a href="#">Posts</a></li>
+            <li><a href="#">Comments</a></li>
+            <li><a href="#">Tags</a></li>
+            <li><a href="#">Reports</a></li>
+            <li><a href="#">Orders</a></li>
+          </ul>
+        </div>
+
+        <!-- Collapsed Icons (visible only when panel is collapsed) -->
+
+        <div class="control-panel-collapsed pt-10">
+          <div class="collapsed-icon" title="User Management">
+            <i
+              class="fa-solid fa-users-gear"
+              id="userGear"
+              data-toggle="UserIdDrpdwn"
+              data-group="panel"
+            ></i>
+          </div>
+          <!-- User Management Dropdown -->
+          <div
+            class="user-man-Drpdwn dropdown-panel"
+            id="UserIdDrpdwn"
+            data-group="panel"
+          >
+            <ul class="user-Drpdwn-link">
+              <li><a href="#">Users</a></li>
+              <li><a href="#">Roles</a></li>
+              <li><a href="#">Permissions</a></li>
+            </ul>
+          </div>
+          <div class="collapsed-icon" title="Content Management">
+            <i
+              class="fa-solid fa-file-lines"
+              id="fileLines"
+              data-toggle="userContent"
+              data-group="panel"
+            ></i>
+          </div>
+          <div
+            class="user-man-Drpdwn dropdown-panel"
+            id="userContent"
+            data-group="panel"
+          >
+            <ul class="user-Drpdwn-link">
+              <li><a href="#">Posts</a></li>
+              <li><a href="#">Comments</a></li>
+              <li><a href="#">Tags</a></li>
+              <li><a href="#">Reports</a></li>
+              <li><a href="#">Orders</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content Area -->
+      <main role="main" class="main-content">
+        <!-- Welcome Section -->
+        <section class="top-row">
+          <div class="welcome-card">
+            <div class="welcome-text">
+              <h2>Welcome back, Admin 👋</h2>
+              <p>Here&apos;s a quick overview of what&apos;s happening today.</p>
+            </div>
+            <div class="progress-card">
+              <h4>Charity Donation</h4>
+              <p>20% of the 100 Students donated</p>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 60%;"></div>
+              </div>
+            </div>
+            <div class="progress-card">
+              <h4>Monthly Enrollment Goal</h4>
+              <p>50% of the 100 College Students enrolled</p>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 60%;"></div>
+              </div>
+            </div>
+            <div class="progress-card">
+              <h4>Monthly Enrollment Goal</h4>
+              <p>50% of the 100 Highschool Students enrolled</p>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width: 60%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Event timeline -->
+          <div class="placeholder-card">
+            <h3>Upcoming Events</h3>
+            <div class="timeline-card">
+              <div class="card-chart">
+                <canvas id="eventTimelineChart"></canvas>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section class="dashboard-section">
+          <h3>Dashboard</h3>
+          <div class="card-container">
+            <div class="db-card" data-chart="bar">
+              <div class="card-chart">
+                <canvas id="barChart"></canvas>
+              </div>
+            </div>
+            <div class="db-card" data-chart="pie">
+              <div class="card-chart">
+                <canvas id="pieChart"></canvas>
+              </div>
+            </div>
+            <div class="db-card" data-chart="line">
+              <div class="card-chart">
+                <canvas id="subjectChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="db-card-footer text-end">
+            <a href="dashboard.html">View More</a>
+          </div>
+        </section>
+
+        <!-- Activity Section -->
+        <section class="activity-section">
+          <h3>Recent Activity</h3>
+          <div class="activity-box">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Teachers</th>
+                  <th>Enrolled</th>
+                  <th>Subjects</th>
+                  <th>Present</th>
+                  <th>Absents</th>
+                  <th>Drop Outs</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>Lopez, Bryan Chou</td>
+                  <td>45</td>
+                  <td>2</td>
+                  <td>40</td>
+                  <td>5</td>
+                  <td>0</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>Lopez, Bryan Chou</td>
+                  <td>45</td>
+                  <td>2</td>
+                  <td>40</td>
+                  <td>5</td>
+                  <td>0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer role="contentinfo" class="footer">
+        <p>© 2025 Adnel Admin Panel — All rights reserved</p>
+      </footer>
+    </div>
+  </body>
+
+  <script src="assets/imports/js/chart.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</html>

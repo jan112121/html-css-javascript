@@ -1,0 +1,124 @@
+@media (max-width: 768px) {
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .navbar .nav-items {
+    display: none;
+  }
+
+  .web-brand {
+    flex: 1;
+    order: 1;
+  }
+
+  .con-icons {
+    display: none;
+  }
+
+  .user {
+    order: 3;
+    margin-left: 1rem;
+  }
+
+  .sidebar {
+    display: flex;
+    background-color: rgb(224, 224, 224);
+    position: fixed;
+    right: 0;
+    height: 100vh;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 999;
+  }
+  .side-items {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 5rem;
+    margin: 5px;
+    list-style: none;
+    gap: 1rem;
+  }
+
+  .side-links a {
+    text-decoration: none;
+    color: var(--text-color-links);
+  }
+
+  .sidebar.show {
+    transform: translateX(0);
+  }
+
+  .user-menu ul {
+    display: none;
+  }
+
+  #sideBackdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 998;
+  }
+
+  #sideBackdrop.show {
+    opacity: 1;
+    visibility: visible;
+  }
+  /* Layout Section for the control panel */
+
+  .layout-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+  }
+  .main-content {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 1rem;
+  }
+  /* hides the control panel */
+  .control-panel {
+    display: none;
+  }
+
+  /* Layout grid */
+
+  .layout-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
+    min-height: 100vh;
+  }
+
+  .main-content {
+    padding: 1rem;
+  }
+
+  .top-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .card-container {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  /* 
+  canvas {
+    display: block;
+    margin: 2rem auto;
+    width: 500px;
+    max-height: 100%;
+  } */
+}

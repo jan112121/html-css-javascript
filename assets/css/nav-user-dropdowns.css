@@ -1,0 +1,223 @@
+.con-icons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 12px;
+  color: rgb(66, 66, 66);
+}
+
+/* Notif counter */
+.notif-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 5px;
+  font-size: 10px;
+  font-weight: bold;
+  color: white;
+  background-color: red;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.msg-btn,
+.notif-btn {
+  position: relative;
+  display: inline-block;
+}
+
+/* Message dropdown Styles */
+.msg-btn {
+  transition: color 0.2s ease-in-out;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+.msg-btn:hover {
+  color: gray;
+  transition: color 0.2s ease-in-out;
+}
+
+.msg-dropdown {
+  position: absolute;
+  top: 80px;
+  background-color: whitesmoke;
+  right: 10px;
+  width: 320px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 1rem;
+  z-index: 1000;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s;
+  pointer-events: none;
+}
+
+.msg-dropdown.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.msg-dropdown h4 {
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+.msg-list {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+}
+.msg-list li {
+  gap: 10px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.msg-list li:last-child {
+  border-bottom: none;
+}
+.timestamp {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+.dropdown-footer {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dropdown-footer a {
+  font-size: 0.85rem;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+/* Notifications dropdown Styles */
+
+.notif-btn {
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+  font-size: 1.5rem;
+}
+.notif-btn:hover {
+  color: gray;
+  transition: color 0.2s ease-in-out;
+}
+
+.notif-dropdown {
+  position: absolute;
+  top: 80px;
+  right: 10px;
+  width: 320px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 1rem;
+  z-index: 1000;
+  background-color: whitesmoke;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s;
+  pointer-events: none;
+}
+
+.notif-dropdown.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.notif-list {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+}
+
+.notif-list li {
+  gap: 10px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Admin Profile dropdown Styles */
+
+.user {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+  gap: 1rem;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  background-color: rgb(46, 46, 56);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.user-profile img {
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Dropdown menu Profiles*/
+
+.user-menu {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  background-color: whitesmoke;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s;
+  pointer-events: none;
+}
+
+.user-menu.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.user-menu ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.user-menu a {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: var(--text-color-links);
+}

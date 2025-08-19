@@ -1,0 +1,109 @@
+.text-center {
+  text-align: center;
+}
+
+.text-end {
+  text-align: end;
+}
+
+.text-start {
+  text-align: start;
+}
+
+.pt-10 {
+  padding-top: 10px;
+}
+
+.btn-success {
+  background-color: green;
+  border: none;
+  padding-left: 40px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-right: 40px;
+  border-radius: 20px;
+  color: white;
+  font-size: 20px;
+}
+
+.btn-warning {
+  background-color: orange;
+  border: none;
+  padding-left: 40px;
+  padding-right: 40px;
+  border-radius: 20px;
+  color: white;
+  font-size: 20px;
+}
+
+.arrow-btn {
+  background: #5396dd;
+  color: white;
+  padding: 0.75rem 2rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  clip-path: polygon(0 0, 90% 0, 100% 50%, 90% 100%, 0 100%);
+}
+
+.arrow-btn:hover {
+  background: #0056b3;
+  transform: translateX(2px);
+  transition: 0.3s ease;
+}
+
+.chevron-btn {
+  position: relative;
+  background-color: #007bff;
+  color: white;
+  padding: 0.75rem 2rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px 0 0 4px;
+  overflow: hidden;
+}
+
+.chevron-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -20px;
+  width: 0;
+  height: 0;
+  border-top: 32px solid transparent;
+  border-bottom: 32px solid transparent;
+  border-left: 20px solid #007bff;
+}
+
+.slanted-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 1rem 2.5rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  clip-path: polygon(0 0, 90% 0, 100% 100%, 10% 100%);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.slanted-btn:hover {
+  background-color: #0056b3;
+  transform: translateX(2px);
+}
+
+.slanted-btn-warning {
+  background-color: #ebb504;
+  color: white;
+  padding: 1rem 2.5rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  clip-path: polygon(0 0, 90% 0, 100% 100%, 10% 100%);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.slanted-btn-warning:hover {
+  background-color: #a06300;
+  transform: translateX(2px);
+}
